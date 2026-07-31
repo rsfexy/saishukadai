@@ -1,8 +1,8 @@
 <?php
 // データベース接続設定の例
-$dsn = 'mysql:host=localhost;dbname=rakutabi_db;charset=utf8mb4';
-$user = 'db_user';
-$password = 'db_password';
+$dsn = 'mysql:host=localhost;dbname=karaoke_db;charset=utf8mb4';
+$user = 'karaoke_user';       // ここを root から変更
+$password = 'karaoke_pass';   // ここをパスワードに変更
 
 try {
     // PDOを使ってデータベースに接続
