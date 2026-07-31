@@ -10,7 +10,7 @@ try {
     $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 
     // グルメと旅行のスポット情報を取得するSQL
-    $sql = "SELECT spot_name, category, description FROM spots WHERE category IN ('gourmet', 'travel') ORDER BY created_at DESC LIMIT 3";
+    $sql = "SELECT spot_name, category, description FROM participants WHERE category IN ('gourmet', 'travel') ORDER BY created_at DESC LIMIT 3";
     $stmt = $pdo->query($sql);
     
     // 結果を配列として取得
